@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Realistic Minecraft (Browser)</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="game" width="1280" height="720" aria-label="Minecraft-like game canvas"></canvas>
+
+    <div class="hud" id="hud">
+      <div class="stats">
+        <span id="health">❤️ 100</span>
+        <span id="kills">☠️ 0</span>
+        <span id="saveStatus">not saved</span>
+      </div>
+      <div class="toolbar">
+        <button id="saveBtn" type="button">Save</button>
+        <button id="loadBtn" type="button">Load</button>
+        <button id="resetBtn" type="button">New World</button>
+      </div>
+      <div class="hotbar" id="hotbar"></div>
+    </div>
+
+    <div class="overlay" id="overlay">
+      <h1>Realistic Minecraft</h1>
+      <p>Click to play · WASD move · Space jump · Left mine / attack · Right place · 1-5 block select</p>
+    </div>
+
+    <script src="game.js"></script>
+  </body>
+</html>
